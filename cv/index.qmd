@@ -3,9 +3,7 @@ title: CV
 description: Education, experience, awards, and skills.
 ---
 
-<!-- To offer a PDF: add your file as cv/cv.pdf and uncomment the next line.
-     Consider a version without your phone number, since this site is public. -->
-<!-- [Download CV (PDF)](cv.pdf) -->
+[Download CV (PDF)](Megan_Millet_CV.pdf){.btn .btn-primary download="Megan_Millet_CV.pdf"}
 
 ## Education
 
