@@ -1,60 +1,66 @@
 ---
 title: ""
-pagetitle: "Your Name"
+pagetitle: "Megan Millet"
 page-layout: full
 toc: false
 ---
 
 ::: {.hero}
 ::: {.hero-copy}
-# Your Name
+# Megan Millet
 
 ::: {.affiliation}
-Your Title\
-Your Institution or Organization
+Ph.D. Student, Applied Mathematics\
+Illinois Institute of Technology
 :::
 
 ::: {.lead-copy}
-Two or three sentences about what you work on and why it matters.
-Write it for a smart reader outside your field.
+I work on quasi-Monte Carlo methods and statistical computing: making
+high-dimensional numerical integration faster and more reliable. My interests
+also include time series, statistical modeling, network science and
+optimization, and numerical methods.
 :::
 
 ::: {.profile-links}
-[Email](mailto:you@example.com)
+[Email](mailto:meganmillet@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/megmillet)
 [GitHub](https://github.com/megmillet)
-[Google Scholar](https://scholar.google.com/)
-[LinkedIn](https://www.linkedin.com/)
 :::
 :::
 
 ::: {.portrait}
-![](assets/profile.svg){fig-alt="Portrait of Your Name"}
+![](assets/profile.svg){fig-alt="Portrait of Megan Millet"}
 :::
 :::
 
 ::: {.section-links}
 ::: {}
-## [Research](research/index.qmd)
-A one-line summary of your research themes.
-
-## [Publications](publications/index.qmd)
-Papers, preprints, and other writing.
-
-## [Teaching](teaching/index.qmd)
-Courses and teaching materials.
+## [Research & Projects](research/index.qmd)
+Optimal weights for lattice sequences, network analysis, and statistical modeling.
 :::
 ::: {}
-## [Talks](talks/index.qmd)
-Slides and recordings from presentations.
-
+## [Teaching](teaching/index.qmd)
+Calculus at Illinois Tech, and earlier courses as a TA at McGill.
+:::
+::: {}
 ## [CV](cv/index.qmd)
-Education, experience, and a downloadable CV.
+Education, experience, awards, and skills.
 :::
 :::
 
-## Bio {#bio}
+## About {#bio}
 
 ::: {.bio}
-A short third-person or first-person bio: where you are now, where you've been,
-and anything personal you'd like to share.
+I am a Ph.D. student in Applied Mathematics at Illinois Institute of Technology
+in Chicago, where my research focuses on quasi-Monte Carlo methods. I also
+teach, most recently as the instructor of record for
+Calculus II (Fall 2026).
+
+Before Illinois Tech, I earned a B.A. in Mathematics with a minor in Computer
+Science at McGill University in Montreal, including a semester studying
+mathematics and computer science at EPFL in Lausanne, Switzerland. Alongside my
+studies I work as a consumer insights data analyst at Takasago International,
+analyzing survey and social-listening data with teams across 12 countries.
+
+I speak English, Spanish, Portuguese, and French.
 :::
