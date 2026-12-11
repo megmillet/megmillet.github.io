@@ -1,0 +1,15 @@
+---
+title: Teaching
+description: Courses and teaching materials.
+---
+
+## Current courses
+
+### COURSE 101: Course Title — Fall 2026
+
+A one-line description. [Course website](https://example.com) · [Syllabus](https://example.com)
+
+## Past courses
+
+- COURSE 202: Course Title (Spring 2026)
+- COURSE 303: Course Title (Fall 2025)

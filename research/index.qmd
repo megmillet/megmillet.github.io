@@ -1,0 +1,21 @@
+---
+title: Research
+description: Research interests and current projects.
+---
+
+A short overview of your research program in plain language.
+
+## Current projects
+
+### Project one
+
+What the question is, why it matters, and what you've found so far.
+Link to [related papers](../publications/index.qmd) or code.
+
+### Project two
+
+Another project.
+
+## Collaborators
+
+- Name, Institution

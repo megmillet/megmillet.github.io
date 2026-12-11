@@ -1,0 +1,16 @@
+---
+title: Publications
+description: Papers, preprints, and other writing.
+bibliography: pubs.bib
+nocite: |
+  @*
+---
+
+Every entry in `publications/pubs.bib` is listed below automatically.
+Export a `.bib` file from Zotero, Google Scholar, or your reference manager and
+replace `pubs.bib` with it.
+
+[Google Scholar](https://scholar.google.com/) · [Download BibTeX](pubs.bib)
+
+::: {#refs}
+:::

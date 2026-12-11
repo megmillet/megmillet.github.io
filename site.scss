@@ -1,0 +1,55 @@
+/*-- scss:defaults --*/
+// Change these few values to make the site yours.
+$primary: #2b5f8a;
+$body-bg: #fbfaf7;
+$body-color: #23292e;
+$link-color: $primary;
+$navbar-bg: $body-bg;
+$font-family-sans-serif: system-ui, "Segoe UI", Roboto, sans-serif;
+$headings-font-family: Georgia, "Times New Roman", serif;
+
+/*-- scss:rules --*/
+html { font-size: 17px; }
+.navbar { border-bottom: 1px solid #dcd9d0; }
+.navbar-brand { font-family: $headings-font-family; }
+main.content h1 { font-weight: 400; }
+main.content h2 { border-bottom: 1px solid #dcd9d0; padding-bottom: .2rem; }
+
+/* Home page hero: text on the left, portrait on the right */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 200px;
+  gap: 2.5rem;
+  align-items: start;
+  margin: 2rem 0;
+  max-width: 1000px;
+}
+.hero h1 { margin-top: 0; }
+.hero .portrait img { width: 200px; height: auto; border-radius: 6px; }
+.affiliation { color: #5f676c; margin-bottom: 1rem; }
+.lead-copy { font-size: 1.15rem; line-height: 1.6; max-width: 38rem; }
+.profile-links { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; margin-top: 1rem; }
+
+/* Two-column section cards on the home page */
+.section-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .5rem 2rem;
+  margin: 1.5rem 0;
+  max-width: 1000px;
+}
+.section-links h2 { font-size: 1.25rem; border: 0; margin-top: .4rem; }
+.bio { max-width: 44rem; }
+
+/* Publications list */
+#refs .csl-entry { margin-bottom: .9rem; }
+
+@media (max-width: 760px) {
+  .hero { grid-template-columns: minmax(0, 1fr) 120px; gap: 1rem; }
+  .hero .portrait img { width: 120px; }
+  .section-links { grid-template-columns: 1fr; }
+}
+@media (max-width: 430px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero .portrait { grid-row: 1; }
+}

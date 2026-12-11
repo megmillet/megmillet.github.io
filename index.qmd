@@ -1,0 +1,60 @@
+---
+title: ""
+pagetitle: "Your Name"
+page-layout: full
+toc: false
+---
+
+::: {.hero}
+::: {.hero-copy}
+# Your Name
+
+::: {.affiliation}
+Your Title\
+Your Institution or Organization
+:::
+
+::: {.lead-copy}
+Two or three sentences about what you work on and why it matters.
+Write it for a smart reader outside your field.
+:::
+
+::: {.profile-links}
+[Email](mailto:you@example.com)
+[GitHub](https://github.com/megmillet)
+[Google Scholar](https://scholar.google.com/)
+[LinkedIn](https://www.linkedin.com/)
+:::
+:::
+
+::: {.portrait}
+![](assets/profile.svg){fig-alt="Portrait of Your Name"}
+:::
+:::
+
+::: {.section-links}
+::: {}
+## [Research](research/index.qmd)
+A one-line summary of your research themes.
+
+## [Publications](publications/index.qmd)
+Papers, preprints, and other writing.
+
+## [Teaching](teaching/index.qmd)
+Courses and teaching materials.
+:::
+::: {}
+## [Talks](talks/index.qmd)
+Slides and recordings from presentations.
+
+## [CV](cv/index.qmd)
+Education, experience, and a downloadable CV.
+:::
+:::
+
+## Bio {#bio}
+
+::: {.bio}
+A short third-person or first-person bio: where you are now, where you've been,
+and anything personal you'd like to share.
+:::

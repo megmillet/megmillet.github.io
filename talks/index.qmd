@@ -1,0 +1,13 @@
+---
+title: Talks
+description: Slides and recordings from presentations.
+---
+
+## 2026
+
+- **Talk title.** Conference or Seminar Name, City, Month 2026.
+  [Slides](https://example.com) · [Video](https://example.com)
+
+## 2025
+
+- **Talk title.** Venue, City, Month 2025.

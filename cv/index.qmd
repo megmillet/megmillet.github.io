@@ -1,0 +1,21 @@
+---
+title: CV
+description: Education, experience, and a downloadable CV.
+---
+
+<!-- To offer a PDF: add your file as cv/cv.pdf and uncomment the next line. -->
+<!-- [Download full CV (PDF)](cv.pdf) -->
+
+## Education
+
+- **PhD**, Field, University, Year
+- **BA**, Field, University, Year
+
+## Experience
+
+- **Current Position**, Organization, 2024–present
+- **Previous Position**, Organization, 2020–2024
+
+## Awards
+
+- Award name, Year
