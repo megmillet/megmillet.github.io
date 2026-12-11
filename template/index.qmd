@@ -1,0 +1,41 @@
+---
+title: Website Template
+description: Copy this Quarto website as a starting point for your own published site.
+---
+
+This site is built with [Quarto](https://quarto.org/) and can be adapted for
+your own personal or academic website. The complete source is available in the
+[GitHub repository](https://github.com/megmillet/megmillet.github.io).
+
+## Get a copy
+
+Fork the [website repository](https://github.com/megmillet/megmillet.github.io/fork)
+on GitHub, or clone it locally:
+
+```bash
+git clone https://github.com/megmillet/megmillet.github.io.git
+cd megmillet.github.io
+```
+
+Install [Quarto](https://quarto.org/docs/get-started/), then run
+`quarto preview` to preview your changes locally.
+
+## Make it yours
+
+- Update the site title, URL, description, navigation, and footer in
+  `_quarto.yml`.
+- Replace the content in `index.qmd` and the `research/`, `teaching/`, and
+  `cv/` pages with your own.
+- Replace or remove the profile image in `assets/`.
+- Add or remove pages by editing the navbar in `_quarto.yml`.
+- Run `quarto render` to build the site into `_site/`.
+
+## Publish with GitHub Pages
+
+The included GitHub Actions workflow builds and deploys the site when you push
+to the `main` branch. In your repository, open **Settings → Pages** and set the
+build and deployment source to **GitHub Actions**. After that, pushes to `main`
+will publish the rendered site.
+
+For more detail about editing and publishing this site, see the
+[repository README](https://github.com/megmillet/megmillet.github.io#readme).
