@@ -1,21 +1,63 @@
 ---
 title: CV
-description: Education, experience, and a downloadable CV.
+description: Education, experience, awards, and skills.
 ---
 
-<!-- To offer a PDF: add your file as cv/cv.pdf and uncomment the next line. -->
-<!-- [Download full CV (PDF)](cv.pdf) -->
+<!-- To offer a PDF: add your file as cv/cv.pdf and uncomment the next line.
+     Consider a version without your phone number, since this site is public. -->
+<!-- [Download CV (PDF)](cv.pdf) -->
 
 ## Education
 
-- **PhD**, Field, University, Year
-- **BA**, Field, University, Year
+- **Ph.D., Applied Mathematics** · Illinois Institute of Technology, Chicago · 2025–present
+- **B.A., Mathematics, minor in Computer Science** · McGill University, Montreal · 2020–2025
+- **Study abroad, Mathematics and Computer Science** · École Polytechnique Fédérale de Lausanne (EPFL), Switzerland · Jan–Jul 2024
 
 ## Experience
 
-- **Current Position**, Organization, 2024–present
-- **Previous Position**, Organization, 2020–2024
+### Instructor of Record
+*Illinois Institute of Technology, Department of Applied Mathematics · Aug 2026–present*
+
+Sole instructor for MATH 152 Calculus II: lectures, syllabus, exams, grading, and student advising.
+
+### Graduate Teaching Assistant
+*Illinois Institute of Technology, Department of Applied Mathematics · Aug 2025–Aug 2026*
+
+Led recitations for MATH 152 Calculus II and MATH 151 Calculus I. See [Teaching](../teaching/index.qmd).
+
+### Consumer Insights Data Analyst, Global CIMR
+*Takasago International Corporation, Rockleigh, NJ · Jun 2023–present*
+
+- Applied LLM-powered AI tools and NLP techniques with QDA Miner to generate
+  synthetic consumer panels for preliminary concept testing and exploratory research.
+- Led analysis for 50+ quantitative consumer studies using Meta4, Upsiide, and
+  Toluna, turning survey data into strategic recommendations for clients.
+- Global CIMR lead for social listening, working with teams in 12 countries on
+  initiatives spanning 28 international markets.
+- Presented findings and recommendations directly to clients.
+
+### Undergraduate Teaching Assistant
+*McGill University, Department of Mathematics and Statistics · Sep 2022–Dec 2024*
+
+Probability, Statistics, Statistical Computing, Algebra III, and Calculus I & II,
+for courses serving 100+ students.
+
+## Research
+
+See [Research & Projects](../research/index.qmd).
 
 ## Awards
 
-- Award name, Year
+- **Tomlinson Engagement Award for Mentoring** · McGill University, 2023
+- **BioCase Competition, 2nd place** · McGill University, 2022
+- **Vertical Flight Society Competition, 3rd place** · Canadian Mobility and Aerospace Institute, 2022
+- **Seal of French Biliteracy** · New Jersey Department of Education, 2019
+
+## Skills
+
+- **Computational:** Monte Carlo methods, numerical optimization, statistical
+  modeling, stochastic simulation, time series analysis, machine learning, NLP,
+  graph theory and network analysis
+- **Programming:** Python, R, C++, C, C#, Java, SQL, LaTeX, Bash/Unix
+- **Data:** NumPy, pandas, SciPy, NetworkX, scikit-learn, Matplotlib, Jupyter, QMCPy, mpmath
+- **Languages:** English, Spanish, Portuguese, French

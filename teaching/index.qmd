@@ -1,15 +1,31 @@
 ---
 title: Teaching
-description: Courses and teaching materials.
+description: Courses taught at Illinois Institute of Technology and McGill University.
 ---
 
-## Current courses
+## Illinois Institute of Technology
 
-### COURSE 101: Course Title — Fall 2026
+### Instructor of record
 
-A one-line description. [Course website](https://example.com) · [Syllabus](https://example.com)
+- **MATH 152 Calculus II** · Fall 2026\
+  Sole instructor: lectures, syllabus, exams, grading, and student advising.
 
-## Past courses
+### Graduate teaching assistant
 
-- COURSE 202: Course Title (Spring 2026)
-- COURSE 303: Course Title (Fall 2025)
+- **MATH 152 Calculus II** · Spring 2026 · led recitations
+- **MATH 151 Calculus I** · Fall 2025 · led recitations
+
+## McGill University
+
+### Undergraduate teaching assistant
+
+Grading and office hours for courses serving 100+ students.
+
+- **MATH 456 Honors Algebra III** · Fall 2024
+- **MATH 323 Probability** · Fall 2023
+- **MATH 204 Statistics** · Winter 2023
+- **MATH 208 Statistical Computing** · Winter 2023
+- **MATH 140 Calculus I** · Fall 2022
+- **MATH 141 Calculus II** · Fall 2022
+
+In 2023 I received McGill's Tomlinson Engagement Award for Mentoring.

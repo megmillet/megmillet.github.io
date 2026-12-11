@@ -7,9 +7,9 @@ project:
     - cv/*.pdf
 
 website:
-  title: "Your Name"                      # TODO: your name
+  title: "Megan Millet"
   site-url: https://megmillet.github.io
-  description: "Personal website of Your Name."   # TODO: one-line description (used by search engines)
+  description: "Megan Millet, Ph.D. student in Applied Mathematics at Illinois Institute of Technology, working on quasi-Monte Carlo methods and statistical computing."
   navbar:
     background: light
     collapse-below: lg
@@ -17,30 +17,30 @@ website:
       - href: index.qmd
         text: Home
       - href: research/index.qmd
-        text: Research
-      - href: publications/index.qmd
-        text: Publications
+        text: Research & Projects
       - href: teaching/index.qmd
         text: Teaching
-      - href: talks/index.qmd
-        text: Talks
       - href: cv/index.qmd
         text: CV
     right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/megmillet
+        aria-label: LinkedIn
       - icon: github
         href: https://github.com/megmillet
         aria-label: GitHub
   search:
     type: overlay
   page-footer:
-    left: "© 2026 Your Name"              # TODO
+    left: "© 2026 Megan Millet"
     right: "Built with [Quarto](https://quarto.org)"
 
 format:
   html:
     theme:
-      - cosmo
-      - site.scss
+      light: [cosmo, site.scss, light.scss]
+      dark: [darkly, site.scss, dark.scss]
+    respect-user-color-scheme: true   # first visit follows the visitor's system setting
     lang: en
     toc: false
     page-layout: article

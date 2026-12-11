@@ -18,8 +18,10 @@ quarto render         # full build into _site/ (not committed)
 |---|---|
 | Site title, navbar, footer, theme | `_quarto.yml` |
 | Home page (bio, links, photo) | `index.qmd` |
-| Colours, fonts, home-page layout | `site.scss` |
-| Publications list | `publications/pubs.bib` (any BibTeX export) |
+| Fonts, layout (both themes) | `site.scss` |
+| Light / dark colours | `light.scss`, `dark.scss` |
+| Research & Projects | `research/index.qmd` |
+| Teaching | `teaching/index.qmd` |
 | Photo | `assets/` (point `index.qmd` at your file) |
 | CV PDF | `cv/cv.pdf`, then uncomment the link in `cv/index.qmd` |
 

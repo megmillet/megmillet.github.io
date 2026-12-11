@@ -1,21 +1,57 @@
 ---
-title: Research
-description: Research interests and current projects.
+title: Research & Projects
+description: Research on quasi-Monte Carlo methods, plus projects in network science and statistics.
 ---
 
-A short overview of your research program in plain language.
+**Interests:** quasi-Monte Carlo methods, statistical computing, time series,
+statistical modeling, network science and optimization, numerical methods.
 
-## Current projects
+## Research
 
-### Project one
+### Optimal Block Weights for Lattice Sequences
 
-What the question is, why it matters, and what you've found so far.
-Link to [related papers](../publications/index.qmd) or code.
+*Illinois Institute of Technology, Department of Applied Mathematics · 2026 · Advised by Dr. Fred J. Hickernell*
 
-### Project two
+Lattice sequences give excellent quasi-Monte Carlo estimates when the number of
+sample points is a power of two, but practitioners often stop at other sample
+sizes. This project finds the best way to weight the points in that case.
 
-Another project.
+- Derived a closed-form recursion for the optimal weights, replacing a matrix
+  solve and computing the weights in under 0.005 ms for up to 10^6^ points.
+- Established that the weights are always positive and, in the worst case, always
+  do better than discarding the extra points; verified this numerically for
+  every sample size up to 2^20^ in Python ([QMCPy](https://qmcpy.org/), mpmath).
+- Contributed a section to *The Quality of Lattice Sequences for Arbitrary
+  Sample Size* (L. Matiukha, Y. Ding, F. J. Hickernell, M. Millet; manuscript
+  under revision).
 
-## Collaborators
+### The Mathematics of PageRank
 
-- Name, Institution
+*Undergraduate honors research · McGill University, Department of Mathematics and Statistics · 2024 · Advised by Dr. Jessica Lin*
+
+- Studied the theoretical foundations of PageRank, connecting discrete harmonic
+  functions and random walks on ℤ^d^ to graph Laplacians and Markov chains.
+- Analyzed the spectral structure of the Google matrix, relating random-walk
+  formulations to eigenvector centrality and spectral graph theory.
+- Presented the findings to department faculty.
+
+## Projects
+
+### Movie Network Analysis
+
+*MATH 539 Network Modeling & Statistics · Illinois Tech · 2026*
+
+- Built a bipartite reviewer–movie network from 99,868 Amazon reviews (66,556
+  reviewers, 25,707 movies) in Python with NetworkX and pandas.
+- Louvain community detection found 143 communities with high modularity
+  (*Q* = 0.80).
+- 56.2% of reviewers active across several years showed significant taste
+  drift over time, many becoming more critical.
+
+### Amazon India Product Discounts and Ratings
+
+*MATH 563 Mathematical Statistics · Illinois Tech · 2026*
+
+- Used ANOVA and OLS regression on 1,426 product listings to show that product
+  category explains more of the variation in ratings than discount depth
+  (*p* < 0.001).
