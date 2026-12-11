@@ -3,6 +3,8 @@ title: CV
 description: Education, experience, awards, and skills.
 ---
 
+[LaTeX starter resume template](https://github.com/megmillet/LaTeX-Starter-Guide/blob/main/resume-starter-guide.tex)
+
 [Download CV (PDF)](Megan_Millet_CV.pdf){.btn .btn-primary download="Megan_Millet_CV.pdf"}
 
 ## Education

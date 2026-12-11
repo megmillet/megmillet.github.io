@@ -22,6 +22,8 @@ website:
         text: Teaching
       - href: cv/index.qmd
         text: CV
+      - href: template/index.qmd
+        text: Website Template
     right:
       - icon: linkedin
         href: https://www.linkedin.com/in/megmillet
